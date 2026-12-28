@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds Delete session… to a session's right-click / more menu. Confirming permanently removes the session and its DSH-stored history, including subagent and side-conversation records descended from it, and stops any work running in it. The session you are currently viewing cannot be deleted until you switch away. Only the local DSH owner can use it. Files the session created are not affected; attachment objects, search indexes, and third-party plugin caches may remain, and logs already uploaded to DeepSeek cannot be recalled."
+  }
+}

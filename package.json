@@ -1,0 +1,61 @@
+{
+  "name": "@joythatway/dsh-session-delete",
+  "version": "1.0.1",
+  "type": "module",
+  "description": "DeepSeek Harness 会话删除插件：在会话右键菜单加入永久删除，自动释放当前进程里已打开的会话句柄。 · Right-click permanent session deletion for DeepSeek Harness, with live-session release and a confirmation dialog.",
+  "license": "MIT",
+  "author": "joythatway",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joythatway/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/joythatway/dsh-session-delete#readme",
+  "bugs": {
+    "url": "https://github.com/joythatway/dsh-session-delete/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "delete",
+    "privacy"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}

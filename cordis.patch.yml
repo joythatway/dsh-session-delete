@@ -1,0 +1,3 @@
+- insert:
+    - id: session-delete
+      name: '@joythatway/dsh-session-delete'
